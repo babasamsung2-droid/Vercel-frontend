@@ -1,0 +1,52 @@
+# OS/Editor
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Build/Cache outputs
+dist/
+build/
+out/
+.cache/
+.temp/
+.tmp/
+.vite/
+.next/
+
+# Vercel
+.vercel/
+
+# Coverage
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local databases (do not commit local DBs)
+*.sqlite
+*.sqlite3
+*.db
+server/data.sqlite3
+
+# Misc
+.sass-cache/
+bower_components/
